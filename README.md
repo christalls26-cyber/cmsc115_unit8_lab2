@@ -1,24 +1,24 @@
 # Reflection – AI Number Program Lab
 
 ##  Student Name:
-(Enter your name here)
+ Keon Morris
 
 ##  GitHub Repository Link:
-(Insert your repository URL here)
+https://github.com/christalls26-cyber/cmsc115_unit8_lab2
 
 ## Iteration 1
 
-What the AI code does:
--
+## What the AI code does:
+- The AI-generated code adds all the integers in the array and returns the total.
 
-Tests passed/failed:
--
+## Tests passed/failed:
+- One test passed and three tests failed. The method returned the sum instead of the largest integer.
 
-What surprised you:
--
+## What surprised you:
+- I was surprised that the AI generated code that compiled successfully but did not return the expected results. This showed me the importance of providing clear and specific instructions to AI.
 
-Commit message:
--
+## Commit message:
+- Iteration 1: AI-generated implementation
 
 ---
 
