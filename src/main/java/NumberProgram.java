@@ -9,12 +9,14 @@ public class NumberProgram {
     }
 
     public static int findResult(int[] values) {
-        int result = 0;
+        int largest = values[0];
 
         for (int value : values) {
-            result += value;
+            if (value > largest) {
+                largest = value;
+            }
         }
 
-        return result;
+        return largest;
     }
 }

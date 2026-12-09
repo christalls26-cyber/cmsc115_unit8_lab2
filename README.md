@@ -24,17 +24,17 @@ https://github.com/christalls26-cyber/cmsc115_unit8_lab2
 
 ## Iteration 2
 
-What changed:
--
+## What changed:
+- The method was changed from calculating the sum of the array to finding and returning the largest integer.
 
-What improved:
--
+## What improved:
+- Three out of four tests passed compared to only one test passing in the first iteration. The method now correctly finds the largest value in a nonempty array.
 
-What still failed and why:
--
+## What still failed and why:
+- The empty array test failed because the method attempts to access the first element of an array that contains no elements. This caused an ArrayIndexOutOfBoundsException.
 
-Commit message:
--
+## Commit message:
+- teration 2: largest value implementation
 
 ---
 
